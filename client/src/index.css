@@ -1,0 +1,47 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #f7f7f5;
+  --surface: #ffffff;
+  --ink: #0b0b0c;
+  --ink2: #2a2a2c;
+  --border: rgba(11, 11, 12, 0.14);
+
+  /* accents (dark, solid, professional) */
+  --accent-indigo: #1e3a8a;
+  --accent-emerald: #065f46;
+  --accent-burgundy: #6d1a36;
+  --accent-teal: #0f4c5c;
+
+  --radius: 16px;
+}
+
+/* Base page */
+html, body { height: 100%; }
+body {
+  background: var(--bg);
+  color: var(--ink);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Accessible focus */
+:focus-visible {
+  outline: 2px solid var(--accent-teal);
+  outline-offset: 3px;
+}
+
+/* Reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Utility: thin “ink” border look */
+.ink-border {
+  border: 1px solid var(--border);
+}

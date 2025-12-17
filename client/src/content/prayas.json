@@ -1,0 +1,63 @@
+{
+  "org": {
+    "name": "PRAYAS",
+    "type": "Non-governmental organization (NGO)",
+    "foundedYear": 2016,
+    "foundedCity": "Kolkata",
+    "founder": "Mrinal Kanti Bhanja",
+    "registeredUnder": "Indian Trusts Act",
+    "summary": "Prayas began its journey in 2016 with the mission of contributing to the technical and economic development of the nation.",
+    "history": [
+      {
+        "year": 2016,
+        "text": "Prayas began its journey in 2016 with the mission of contributing to the technical and economic development of the nation. Initially, Prayas was founded in Kolkata by Mrinal Kanti Bhanja."
+      },
+      {
+        "year": 2025,
+        "text": "In 2025, after separation from the Gopali Youth Welfare Society (GYWS), a group of dedicated individuals restructured and stepped forward to lead Prayas."
+      }
+    ],
+    "coFounders2025": [
+      "Santosh Behera",
+      "Sagar Kumar",
+      "Bhawan Prakash",
+      "Lalit Bharati",
+      "Sandip Bera",
+      "Sibaji Kolay",
+      "Rampada Acharaya",
+      "Sudipto Patra"
+    ]
+  },
+  "statements": {
+    "mission": "PRAYAS exists to motivate the individuals and provide them with resources to solve the social problems of their surroundings by channelizing the local resources.",
+    "vision": "In its pursuit of national development, Prayas aims to empower individuals and communities by providing a platform that facilitates the achievement of the Sustainable Development Goals (SDGs). The organization specifically focuses on areas where technical expertise can drive meaningful change. This includes leveraging social engineering principles for positive societal impact, fostering the creation of income-generating startups to address economic disparities, and conducting technical research to find innovative solutions for pressing issues like global warming."
+  },
+  "motivation": {
+    "text": "Back in 2004, the founder and chairman observed that youth were largely unaware of real social problems, and even when aware, lacked a platform, mentorship, and guidance to turn ideas into action. This vision led to the birth of PRAYAS in 2016."
+  },
+  "programs": [
+    {
+      "title": "Business Development Program",
+      "summary": "Supports social entrepreneurship by interested entrepreneurs, helping people set up and grow businesses through strategy and business process support."
+    },
+    {
+      "title": "Internship Program",
+      "summary": "Selects youth from institutes to identify social issues and find solutions, with training by experienced professors of IIT Kharagpur."
+    },
+    {
+      "title": "Live Project",
+      "summary": "Channels budding managers into social work by selecting candidates to work on problems and expand into adoption of a region for development support."
+    },
+    {
+      "title": "Global Warming",
+      "summary": "Addresses environmental aspects of development by raising awareness and taking steps to reduce global warming and its effects."
+    },
+    {
+      "title": "Earn a Smile",
+      "summary": "Aims to support underprivileged and homeless children with education, food, and hostel facilities via a Child Education Fund."
+    }
+  ],
+  "impact": {
+    "highlights": []
+  }
+}
